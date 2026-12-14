@@ -428,7 +428,7 @@ function ProductMaster() {
                             <td className="py-3 pr-4">
                                 {product.productImage ? (
                                     <img
-                                        src={`http://localhost:3000/uploads/${product.productImage}`}
+                                        src={`https://retailflowserver.onrender.com/uploads/${product.productImage}`}
                                         alt={product.productName}
                                         className="w-14 h-14 object-cover rounded-lg"
                                     />

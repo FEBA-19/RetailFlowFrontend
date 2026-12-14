@@ -344,7 +344,7 @@ return (
                     {/* Product Image */}
                     {product.productImage ? (
                       <img
-                        src={`http://localhost:3000/uploads/${product.productImage}`}
+                        src={`https://retailflowserver.onrender.com/uploads/${product.productImage}`}
                         alt={product.productName}
                         className="w-16 h-16 object-cover rounded-lg"
                       />
